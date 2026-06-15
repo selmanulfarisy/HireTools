@@ -1,3 +1,4 @@
+# Built-in Android Studio and Gradle Ignore Rules
 *.iml
 .gradle
 /local.properties
@@ -5,11 +6,29 @@
 /.idea/libraries
 /.idea/modules.xml
 /.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+/.idea/nav/
 .DS_Store
 /build
 /captures
 .externalNativeBuild
 .cxx
-local.properties
+/gradlew
+/gradlew.bat
+/gradle/wrapper/gradle-wrapper.jar
+
+# Local User Configurations & Cache
+.idea/shelf
+*.hprof
+
+# Android Virtual Device (AVD) logs
+*.apk
+*.ap_
+*.dex
+
+# Log files
+*.log
+
+# SQLite local lock files (generated during runtime testing)
+*.db-journal
+*.db-wal
+*.db-shm
